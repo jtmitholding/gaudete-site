@@ -4,7 +4,7 @@ Root (/) is French, then /en/, /es/, /it/. Change DOMAIN and EMAIL here only."""
 import os
 
 DOMAIN = "gaudete-app.com"
-EMAIL = "info@gaudete-app.com"
+EMAIL = "jtmitholding@gmail.com"
 UPDATED = {"fr": "19 novembre 2026", "en": "November 19, 2026", "es": "19 de noviembre de 2026", "it": "19 novembre 2026"}
 EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 LANGS = ["fr", "en", "es", "it"]
