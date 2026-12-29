@@ -16,7 +16,7 @@ T = {
   desc="Gaudete bloque les apps qui t'en prennent trop et te propose un temps de prière avant de les ouvrir. Application iPhone catholique.",
   h1="Une prière avant le scroll.", lead="Gaudete est une application toute simple : elle met la prière au cœur de ta vie.",
   verse="« Soyez toujours joyeux. Priez sans cesse. »", verse_src="1 Thessaloniciens 5, 16-17",
-  button="Bientôt sur l'App Store", note="Application pour iPhone. Français, anglais, espagnol et italien.",
+  button="Télécharger sur l'App Store", note="Application pour iPhone. Français, anglais, espagnol et italien.",
   how_h="Comment ça marche",
   how=["Tu choisis les apps qui t'en prennent trop, avec Temps d'écran d'Apple.",
        "Chaque fois que tu voudras en ouvrir une, Gaudete te propose un petit temps de prière.",
@@ -46,7 +46,7 @@ T = {
   desc="Gaudete blocks the apps that take too much of your time and offers a moment of prayer before you open them. A Catholic iPhone app.",
   h1="A prayer before you scroll.", lead="Gaudete is a very simple app: it puts prayer at the heart of your life.",
   verse="\"Rejoice always. Pray without ceasing.\"", verse_src="1 Thessalonians 5:16-17",
-  button="Coming soon on the App Store", note="iPhone app. English, French, Spanish and Italian.",
+  button="Download on the App Store", note="iPhone app. English, French, Spanish and Italian.",
   how_h="How it works",
   how=["You choose the apps that take too much of your time, with Apple's Screen Time.",
        "Each time you want to open one, Gaudete offers a short moment of prayer.",
@@ -76,7 +76,7 @@ T = {
   desc="Gaudete bloquea las apps que te quitan demasiado tiempo y te propone un momento de oración antes de abrirlas. Aplicación católica para iPhone.",
   h1="Una oración antes del scroll.", lead="Gaudete es una aplicación muy sencilla: pone la oración en el centro de tu vida.",
   verse="«Estad siempre alegres. Orad sin cesar.»", verse_src="1 Tesalonicenses 5, 16-17",
-  button="Próximamente en el App Store", note="Aplicación para iPhone. Español, francés, inglés e italiano.",
+  button="Descargar en el App Store", note="Aplicación para iPhone. Español, francés, inglés e italiano.",
   how_h="Cómo funciona",
   how=["Tú eliges las apps que te quitan demasiado tiempo, con Tiempo de uso de Apple.",
        "Cada vez que quieras abrir una, Gaudete te propone un breve momento de oración.",
@@ -106,7 +106,7 @@ T = {
   desc="Gaudete blocca le app che ti rubano troppo tempo e ti propone un momento di preghiera prima di aprirle. App cattolica per iPhone.",
   h1="Una preghiera prima di scorrere.", lead="Gaudete è un'app semplicissima: mette la preghiera al centro della tua vita.",
   verse="«State sempre lieti. Pregate senza interruzione.»", verse_src="1 Tessalonicesi 5, 16-17",
-  button="Presto sull'App Store", note="App per iPhone. Italiano, francese, inglese e spagnolo.",
+  button="Scarica dall'App Store", note="App per iPhone. Italiano, francese, inglese e spagnolo.",
   how_h="Come funziona",
   how=["Scegli le app che ti rubano troppo tempo, con Tempo di utilizzo di Apple.",
        "Ogni volta che vorrai aprirne una, Gaudete ti propone un breve momento di preghiera.",
@@ -176,7 +176,7 @@ def landing(lang, t):
         <h1>{t["h1"]}</h1>
         <p class="lead">{t["lead"]}</p>
         <p class="verse">{t["verse"]}<small>{t["verse_src"]}</small></p>
-        <p><span class="button">{t["button"]}</span></p>
+        <p><a class="button" href="https://apps.apple.com/app/gaudete/id6833888017">{t["button"]}</a></p>
         <p class="note">{t["note"]}</p>
       </div>
       <div class="phone"><img src="{rel}assets/img/welcome.webp" width="300" height="650" alt="Gaudete"></div>
