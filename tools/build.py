@@ -21,9 +21,8 @@ T = {
   how=["Tu choisis les apps qui t'en prennent trop, avec Temps d'écran d'Apple.",
        "Chaque fois que tu voudras en ouvrir une, Gaudete te propose un petit temps de prière.",
        "À toi de méditer ou de prier aussi longtemps que tu le souhaites, puis d'appuyer sur « Amen » pour accéder à ton app."],
-  plans_h="Gratuit ou Premium",
-  free_h="Gratuit", free=["Une app bloquée", "Les 20 citations", "Le Je vous salue Marie"],
-  prem_h="Gaudete Premium · 2,99 € par an", prem=["Apps illimitées et groupes d'apps entiers", "Des prières et des versets de la Bible en plus", "Le partage de tes citations en image"],
+  plans_h="Gaudete Premium", plans_note="Une seule offre, un abonnement annuel. Il s'ouvre au premier lancement.",
+  prem_h="Gaudete Premium · 2,99 € par an", prem=["Apps illimitées et groupes d'apps entiers", "Les prières, les citations et les versets de la Bible", "Le partage de tes citations en image"],
   priv_h="Ta vie privée", priv="Pas de compte, pas de publicité. Tout reste sur ton iPhone : Gaudete ne collecte aucune donnée sur ton usage.",
   nav_priv="Confidentialité", nav_support="Aide et conditions", nav_home="Accueil",
   p_title="Politique de confidentialité", p_updated="Dernière mise à jour",
@@ -51,9 +50,8 @@ T = {
   how=["You choose the apps that take too much of your time, with Apple's Screen Time.",
        "Each time you want to open one, Gaudete offers a short moment of prayer.",
        "It is up to you to meditate or pray as long as you wish, then tap \"Amen\" to open your app."],
-  plans_h="Free or Premium",
-  free_h="Free", free=["One blocked app", "The 20 quotes", "The Hail Mary"],
-  prem_h="Gaudete Premium · 2.99 euros a year", prem=["Unlimited apps and whole groups of apps", "Extra prayers and Bible verses", "Sharing your quotes as images"],
+  plans_h="Gaudete Premium", plans_note="One offer, a yearly subscription. It opens when you first launch the app.",
+  prem_h="Gaudete Premium · 2.99 euros a year", prem=["Unlimited apps and whole groups of apps", "The prayers, quotes and Bible verses", "Sharing your quotes as images"],
   priv_h="Your privacy", priv="No account, no ads. Everything stays on your iPhone: Gaudete collects no data about how you use it.",
   nav_priv="Privacy", nav_support="Help and terms", nav_home="Home",
   p_title="Privacy policy", p_updated="Last updated",
@@ -81,9 +79,8 @@ T = {
   how=["Tú eliges las apps que te quitan demasiado tiempo, con Tiempo de uso de Apple.",
        "Cada vez que quieras abrir una, Gaudete te propone un breve momento de oración.",
        "Tú decides cuánto tiempo meditar o rezar y luego pulsas «Amén» para abrir tu app."],
-  plans_h="Gratis o Premium",
-  free_h="Gratis", free=["Una app bloqueada", "Las 20 citas", "El Ave María"],
-  prem_h="Gaudete Premium · 2,99 € al año", prem=["Apps ilimitadas y grupos enteros de apps", "Más oraciones y versículos de la Biblia", "Compartir tus citas como imagen"],
+  plans_h="Gaudete Premium", plans_note="Una sola oferta, una suscripción anual. Se abre en el primer inicio.",
+  prem_h="Gaudete Premium · 2,99 € al año", prem=["Apps ilimitadas y grupos enteros de apps", "Las oraciones, las citas y los versículos de la Biblia", "Compartir tus citas como imagen"],
   priv_h="Tu privacidad", priv="Sin cuenta, sin anuncios. Todo se queda en tu iPhone: Gaudete no recoge ningún dato sobre cómo lo usas.",
   nav_priv="Privacidad", nav_support="Ayuda y condiciones", nav_home="Inicio",
   p_title="Política de privacidad", p_updated="Última actualización",
@@ -111,9 +108,8 @@ T = {
   how=["Scegli le app che ti rubano troppo tempo, con Tempo di utilizzo di Apple.",
        "Ogni volta che vorrai aprirne una, Gaudete ti propone un breve momento di preghiera.",
        "Sta a te meditare o pregare per tutto il tempo che vuoi, poi premi «Amen» per aprire la tua app."],
-  plans_h="Gratis o Premium",
-  free_h="Gratis", free=["Un'app bloccata", "Le 20 citazioni", "L'Ave Maria"],
-  prem_h="Gaudete Premium · 2,99 € all'anno", prem=["App illimitate e interi gruppi di app", "Altre preghiere e versetti della Bibbia", "Condivisione delle tue citazioni come immagine"],
+  plans_h="Gaudete Premium", plans_note="Una sola offerta, un abbonamento annuale. Si apre al primo avvio.",
+  prem_h="Gaudete Premium · 2,99 € all'anno", prem=["App illimitate e interi gruppi di app", "Le preghiere, le citazioni e i versetti della Bibbia", "Condivisione delle tue citazioni come immagine"],
   priv_h="La tua privacy", priv="Nessun account, nessuna pubblicità. Tutto resta sul tuo iPhone: Gaudete non raccoglie alcun dato su come lo usi.",
   nav_priv="Privacy", nav_support="Aiuto e condizioni", nav_home="Home",
   p_title="Informativa sulla privacy", p_updated="Ultimo aggiornamento",
@@ -187,8 +183,8 @@ def landing(lang, t):
     </section>
     <section class="wrap">
       <h2>{t["plans_h"]}</h2>
+      <p>{t["plans_note"]}</p>
       <div class="cards">
-        <div class="card"><h3>{t["free_h"]}</h3><ul class="list">{li(t["free"])}</ul></div>
         <div class="card"><h3>{t["prem_h"]}</h3><ul class="list">{li(t["prem"])}</ul></div>
       </div>
     </section>
